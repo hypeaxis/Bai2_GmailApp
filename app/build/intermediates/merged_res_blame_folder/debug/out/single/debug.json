@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "C:\\Users\\domin\\.gradle\\daemon\\8.5\\com.example.gmailapp-merged_res-32:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\domin\\.gradle\\daemon\\8.5\\com.example.gmailapp-main-34:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.example.gmailapp-merged_res-32:/drawable_ic_arrow_forward.xml.flat",
+        "source": "com.example.gmailapp-main-34:/drawable/ic_arrow_forward.xml"
+    },
+    {
+        "merged": "C:\\Users\\domin\\.gradle\\daemon\\8.5\\com.example.gmailapp-merged_res-32:\\drawable_ic_edit.xml.flat",
+        "source": "C:\\Users\\domin\\.gradle\\daemon\\8.5\\com.example.gmailapp-main-34:\\drawable\\ic_edit.xml"
+    },
+    {
+        "merged": "com.example.gmailapp-merged_res-32:/layout_item_email.xml.flat",
+        "source": "com.example.gmailapp-main-34:/layout/item_email.xml"
+    },
+    {
+        "merged": "com.example.gmailapp-merged_res-32:/drawable_ic_search.xml.flat",
+        "source": "com.example.gmailapp-main-34:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\domin\\.gradle\\daemon\\8.5\\com.example.gmailapp-merged_res-32:\\drawable_ic_star_filled.xml.flat",
+        "source": "C:\\Users\\domin\\.gradle\\daemon\\8.5\\com.example.gmailapp-main-34:\\drawable\\ic_star_filled.xml"
+    },
+    {
+        "merged": "com.example.gmailapp-merged_res-32:/layout_activity_main.xml.flat",
+        "source": "com.example.gmailapp-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.gmailapp-merged_res-32:/drawable_ic_menu.xml.flat",
+        "source": "com.example.gmailapp-main-34:/drawable/ic_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\domin\\.gradle\\daemon\\8.5\\com.example.gmailapp-merged_res-32:\\drawable_circle_background.xml.flat",
+        "source": "C:\\Users\\domin\\.gradle\\daemon\\8.5\\com.example.gmailapp-main-34:\\drawable\\circle_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\domin\\.gradle\\daemon\\8.5\\com.example.gmailapp-merged_res-32:\\drawable_ic_star_outline.xml.flat",
+        "source": "C:\\Users\\domin\\.gradle\\daemon\\8.5\\com.example.gmailapp-main-34:\\drawable\\ic_star_outline.xml"
+    },
+    {
+        "merged": "C:\\Users\\domin\\.gradle\\daemon\\8.5\\com.example.gmailapp-merged_res-32:\\layout_item_email.xml.flat",
+        "source": "C:\\Users\\domin\\.gradle\\daemon\\8.5\\com.example.gmailapp-main-34:\\layout\\item_email.xml"
+    }
+]

@@ -1,0 +1,36 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color gmail_red
+color purple_200
+color purple_500
+color purple_700
+color teal_200
+color teal_700
+color white
+drawable circle_background
+drawable ic_arrow_forward
+drawable ic_edit
+drawable ic_menu
+drawable ic_search
+drawable ic_star_filled
+drawable ic_star_outline
+id btnCloseSelection
+id btnMenu
+id btnSearch
+id fabCompose
+id ivAvatar
+id ivBookmark
+id ivStar
+id rvEmails
+id selectionBanner
+id toolbar
+id tvAvatarLetter
+id tvPreview
+id tvSenderName
+id tvSubject
+id tvTime
+layout activity_main
+layout item_email
+string app_name
+style Theme.GmailApp
